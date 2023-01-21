@@ -1,6 +1,6 @@
 Welcome to the DTMF_Shield wiki!
 
-This project is devoted to the DTMF_Shield designed by Larry Anderton a number of years ago.
+This project is devoted to the DTMF_Shield designed by Larry Anderton, WA7YLI, a number of years ago.
 
 I, George Byrkit, K9TRV, have brought back his hardware design to be available again, and thanks to Larry we also have the original
 software installer and source code.  That is available for download here, along with 2 variants: a more modern VB.Net version which
