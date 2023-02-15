@@ -30,3 +30,4 @@ My other thrusts at this time are:
      button on your microphone to be the 'MHz' button in the center of the VFO dial.
 
 2) to evaluate whether the TM-732(a) or TM-733(a) can similarly be programmed.  To this end, a TM-732A has arrived today from eBay.
+However, it is less functional than I hoped; the front panel doesn't work (all segments on...), so this is delayed a bit.
