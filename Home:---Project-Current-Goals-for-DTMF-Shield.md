@@ -22,7 +22,9 @@ repeater tx offset, and band limits when not 'widebanded'.
 
 My other thrusts at this time are:
 1) to add support for the 'TM-2400' that was available in Japan.  Werner, OE1RS,has such a unit.
+
      I have added support for the TM-2400 in the CSharp version.  It shows great promise!
+
      Now, on to implement 'custom/odd/non-standard' split/repeater-offset so that the UT1200 and UT2400 are more useful in Europe.
      This involves allowing whole-MHz offset (+/-) up to 30 MHz from the receive frequency.  Note that you need to program the PF
      button on your microphone to be the 'MHz' button in the center of the VFO dial.
